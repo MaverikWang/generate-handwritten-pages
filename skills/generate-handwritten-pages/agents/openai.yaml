@@ -1,0 +1,4 @@
+interface:
+  display_name: "参考笔迹生成手写页面"
+  short_description: "将文字和公式材料生成参考笔迹风格的手写图片及PDF"
+  default_prompt: "使用 $generate-handwritten-pages，把我的材料按提供的原始笔迹样本生成手写页面，并核对公式、按指定纸张和页数打包。"
